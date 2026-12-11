@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Cadastro - Talentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="caixa">
+    <h1>Cadastro de Talentos</h1>
+    <p>Projeto feito por Kelvyn - ADS</p>
+
+    <input type="text" id="nome" placeholder="Nome completo">
+    <input type="email" id="email" placeholder="E-mail (será usado para login)">
+    <input type="password" id="senha" placeholder="Crie uma senha">
+
+    <button onclick="cadastrar()">Salvar Cadastro</button>
+    <button class="botao2" onclick="logar()">Fazer Login</button>
+
+    <p id="mensagem"></p>
+
+    <hr>
+    <p class="pequeno">Simulando a ASSERTI: depois de cadastrar, clique em "Ativar Conta" como se fosse o link do e-mail.</p>
+    <button class="botao3" onclick="ativar()">Ativar Conta (link do e-mail)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
